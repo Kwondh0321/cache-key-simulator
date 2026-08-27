@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cache-key-simulator"
+version = "0.1.0"
+description = "선택한 요청 필드로 결정적 캐시 키가 만들어지는 과정을 표시"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Kwondh0321"}]
+keywords = ["cli", "python", "http"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+cache-key-simulator = "cache_key_simulator:main"
+
+[tool.setuptools]
+py-modules = ["cache_key_simulator"]
+
+[project.urls]
+Source = "https://github.com/Kwondh0321/cache-key-simulator"
+Issues = "https://github.com/Kwondh0321/cache-key-simulator/issues"
